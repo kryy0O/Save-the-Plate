@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Save the Plate - Home</title>
     <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
-    <link rel="stylesheet" href="style.css?v=5">
-    <script src="photos.js?v=5"></script>
+    <link rel="stylesheet" href="style.css?v=7">
+    <script src="photos.js?v=7"></script>
 </head>
 <body>
 
@@ -28,10 +28,11 @@
     </div>
 </header>
 
-<!-- HERO -->
+<!-- HERO (pinned while you scroll) -->
+<div class="hero-pin" id="heroPin">
 <section class="hero">
-    <div>
-        <h1>Cook what you have. Waste nothing.</h1>
+    <div class="hero-text" id="heroText">
+        <h1 class="split">Cook what you have. Waste nothing.</h1>
         <p class="lead">Recipes for your leftovers, storage tips, an expiry tracker and a sharing board, made for students who cook in small kitchens.</p>
         <a href="recipes.html" class="btn">Find a recipe</a>
         <a href="tracker.html" class="btn outline">Track my fridge</a>
@@ -39,34 +40,69 @@
     </div>
     <div class="crate" id="crate" aria-label="Photos of everyday ingredients">
     </div>
+    <div class="scroll-hint" id="scrollHint" aria-hidden="true"><span></span>Scroll</div>
+</section>
+</div>
+
+<!-- STATEMENT (lights up word by word) -->
+<section class="statement" id="statement">
+    <p class="words">Every day, good food ends up in the bin because we forgot it, stored it wrong, or cooked too much. Save the Plate helps you use what you already have.</p>
 </section>
 
 <!-- NUMBERS -->
 <section class="band">
     <div>
-        <div class="big-number">1/3</div>
+        <div class="big-number" data-count="1/3">1/3</div>
         <p>of all food produced in the world is lost or wasted.</p>
         <small>FAO</small>
     </div>
     <div>
-        <div class="big-number">1.05 bn</div>
+        <div class="big-number" data-count="1.05" data-suffix=" bn" data-dec="2">1.05 bn</div>
         <p>tonnes of food were wasted in 2022, about 60% of it at home.</p>
         <small>UNEP Food Waste Index 2024</small>
     </div>
     <div>
-        <div class="big-number">8–10%</div>
+        <div class="big-number" data-count="10" data-prefix="8–" data-suffix="%">8–10%</div>
         <p>of global greenhouse gas emissions come from food nobody eats.</p>
         <small>UNEP</small>
     </div>
 </section>
 
+<!-- HOW IT WORKS (pinned story) -->
+<div class="story" id="story">
+    <div class="story-stage">
+        <div class="story-text">
+            <h2 class="story-title">How it works</h2>
+            <div class="steps">
+                <div class="step active" data-step="0">
+                    <h3>Cook it</h3>
+                    <p>Tick what is left in your fridge. Save the Plate finds meals that use it, best matches first.</p>
+                    <a href="recipes.html" class="btn">Find a recipe</a>
+                </div>
+                <div class="step" data-step="1">
+                    <h3>Store it</h3>
+                    <p>Learn how long each food lasts and where to keep it, so it stays fresh for longer.</p>
+                    <a href="tips.html" class="btn">See storage tips</a>
+                </div>
+                <div class="step" data-step="2">
+                    <h3>Share it</h3>
+                    <p>Too much food? Post it on the sharing board and another student can pick it up tonight.</p>
+                    <a href="share.html" class="btn">Open the board</a>
+                </div>
+            </div>
+            <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+        </div>
+        <div class="story-photos" id="storyPhotos"></div>
+    </div>
+</div>
+
 <!-- TOOLS -->
 <section id="features">
-    <div class="heading">
+    <div class="heading reveal">
         <h2>Six small tools for a zero-waste kitchen</h2>
         <p>Start with what is already in your fridge. Everything works right in your browser.</p>
     </div>
-    <div class="bento">
+    <div class="bento stagger">
         <a href="recipes.html" class="tile big">
             <i class='bx bx-dish'></i>
             <div class="stack" id="stack"></div>
@@ -103,8 +139,8 @@
 
 <!-- ABOUT / SDG -->
 <section class="about" id="about">
-    <div id="aboutPhoto"></div>
-    <div>
+    <div id="aboutPhoto" class="reveal"></div>
+    <div class="reveal">
         <h2>Most food waste starts at home. So can the fix.</h2>
         <p>Students buy food with good plans, then forget it at the back of the fridge. Save the Plate turns "what do I do with this?" into a quick next step: cook it, store it better, or give it away.</p>
         <div class="goals">
@@ -160,8 +196,12 @@
     document.getElementById("stack").innerHTML =
         ["rice", "egg", "tomato"].map(function (k) { return photoTag(k, "stack-photo", 200); }).join("");
     document.getElementById("aboutPhoto").innerHTML = photoTag("meal", "about-photo", 900);
+    document.getElementById("storyPhotos").innerHTML = [["rice", "egg"], ["milk", "tomato"], ["bread", "banana"]].map(function (pair, i) {
+        return '<div class="story-photo' + (i === 0 ? ' active' : '') + '" data-step="' + i + '">' +
+            photoTag(pair[0], "sp-main", 900) + photoTag(pair[1], "sp-small", 400) + '</div>';
+    }).join("");
 </script>
-<script src="script.js?v=5"></script>
-<script src="chatbot.js?v=5"></script>
+<script src="script.js?v=7"></script>
+<script src="chatbot.js?v=7"></script>
 </body>
 </html>
