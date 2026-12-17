@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Save the Plate - Home</title>
     <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
-    <link rel="stylesheet" href="style.css?v=7">
-    <script src="photos.js?v=7"></script>
+    <link rel="stylesheet" href="style.css?v=9">
+    <script src="photos.js?v=9"></script>
 </head>
 <body>
 
@@ -38,7 +38,19 @@
         <a href="tracker.html" class="btn outline">Track my fridge</a>
         <p class="hero-note">Supports <b>SDG 2</b> Zero Hunger and <b>SDG 12</b> Responsible Consumption.</p>
     </div>
-    <div class="crate" id="crate" aria-label="Photos of everyday ingredients">
+    <div class="float-stage" id="floatStage" aria-hidden="true">
+        <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+        <div class="fl fl-main" data-speed="0.35"><div class="glass bob">
+            <small>Your fridge</small>
+            <b>What can I cook?</b>
+            <div class="mini" id="miniChips"></div>
+            <div class="found"><span class="pulse"></span>7 recipes found</div>
+        </div></div>
+        <div class="fl fl-1" data-speed="0.9"><div class="glass bob d1"><span class="ph" data-photo="tomato"></span><p><b>Tomato</b><em class="warn">Eat in 2 days</em></p></div></div>
+        <div class="fl fl-2" data-speed="0.6"><div class="glass bob d2"><span class="ph" data-photo="egg"></span><p><b>Eggs</b><em>21 days left</em></p></div></div>
+        <div class="fl fl-3" data-speed="1.2"><div class="glass bob d3"><span class="ph" data-photo="banana"></span><p><b>Brown banana?</b><em>Make pancakes</em></p></div></div>
+        <div class="fl fl-4" data-speed="0.75"><div class="glass bob d4"><span class="ph" data-photo="onion"></span><p><b>Onion</b><em>Cool, dry place</em></p></div></div>
+        <div class="fl fl-5" data-speed="1.05"><div class="glass bob d5"><span class="ph" data-photo="potato"></span><p><b>Potato pancakes</b><em>3 ingredients</em></p></div></div>
     </div>
     <div class="scroll-hint" id="scrollHint" aria-hidden="true"><span></span>Scroll</div>
 </section>
@@ -184,24 +196,26 @@
             <p>Yuan Ze University</p>
         </div>
     </div>
-    <p class="copyright">© 2026 Save the Plate. All rights reserved.</p>
+    <p class="copyright">© 2026 Save the Plate. Photos: Pexels and Wikimedia Commons.</p>
 </footer>
 
 <script>
     // Ingredient photos for the hero crate and the recipes tile
-    document.getElementById("crate").innerHTML =
-        ["tomato", "egg", "rice", "banana", "onion", "cabbage"].map(function (k) {
-            return photoTag(k, "crate-photo", 360);
-        }).join("") + '<div class="crate-label">What is left in your fridge?</div>';
+    document.querySelectorAll("#floatStage .ph").forEach(function (el) {
+        el.innerHTML = photoTag(el.dataset.photo, "fl-photo", 300);
+    });
+    document.getElementById("miniChips").innerHTML = ["egg", "tomato", "onion"].map(function (k) {
+        return '<span>' + photoTag(k, "fl-chip", 120) + k + '</span>';
+    }).join("");
     document.getElementById("stack").innerHTML =
         ["rice", "egg", "tomato"].map(function (k) { return photoTag(k, "stack-photo", 200); }).join("");
-    document.getElementById("aboutPhoto").innerHTML = photoTag("meal", "about-photo", 900);
-    document.getElementById("storyPhotos").innerHTML = [["rice", "egg"], ["milk", "tomato"], ["bread", "banana"]].map(function (pair, i) {
+    document.getElementById("aboutPhoto").innerHTML = photoTag("pxTofu", "about-photo", 900);
+    document.getElementById("storyPhotos").innerHTML = [["pxNoodles", "egg"], ["pxTomatoes", "milk"], ["pxSandwich", "banana"]].map(function (pair, i) {
         return '<div class="story-photo' + (i === 0 ? ' active' : '') + '" data-step="' + i + '">' +
             photoTag(pair[0], "sp-main", 900) + photoTag(pair[1], "sp-small", 400) + '</div>';
     }).join("");
 </script>
-<script src="script.js?v=7"></script>
-<script src="chatbot.js?v=7"></script>
+<script src="script.js?v=9"></script>
+<script src="chatbot.js?v=9"></script>
 </body>
 </html>

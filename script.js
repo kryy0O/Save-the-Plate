@@ -90,7 +90,7 @@
     // ---------- Scroll-driven scenes (home page) ----------
     const heroPin = document.getElementById("heroPin");
     const heroText = document.getElementById("heroText");
-    const crate = document.getElementById("crate");
+    const floats = Array.from(document.querySelectorAll("#floatStage .fl"));
     const hint = document.getElementById("scrollHint");
     const story = document.getElementById("story");
     const steps = story ? story.querySelectorAll(".step") : [];
@@ -115,7 +115,10 @@
             const p = progress(heroPin);
             heroText.style.transform = "translateY(" + (-p * 120) + "px)";
             heroText.style.opacity = String(1 - p * 1.3);
-            crate.style.transform = "rotate(" + (-2 + p * 2) + "deg) scale(" + (1 + p * 0.18) + ") translateX(" + (-p * 18) + "%)";
+            floats.forEach(function (f) {
+                const sp = Number(f.dataset.speed || 1);
+                f.style.transform = "translate3d(0," + (-p * 220 * sp) + "px,0) scale(" + (1 + p * 0.06 * sp) + ")";
+            });
             if (hint) hint.style.opacity = p > 0.05 ? "0" : "1";
         }
 
@@ -136,6 +139,20 @@
                 story.querySelectorAll(".story-photo").forEach((ph, i) => ph.classList.toggle("active", i === step));
             }
         }
+    }
+
+    // Cards follow the mouse a little (desktop)
+    const stage = document.getElementById("floatStage");
+    if (stage && !reduce) {
+        stage.parentElement.addEventListener("mousemove", function (e) {
+            if (small()) return;
+            const r = stage.getBoundingClientRect();
+            const x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+            floats.forEach(function (f) {
+                const sp = Number(f.dataset.speed || 1);
+                f.firstElementChild.style.translate = (x * 18 * sp) + "px " + (y * 14 * sp) + "px";
+            });
+        });
     }
 
     let ticking = false;

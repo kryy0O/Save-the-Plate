@@ -17,11 +17,19 @@ const PHOTOS = {
     chicken: { file: "Chili_Garlic_Chicken_-_Flickr_-_MattCC716.png", emoji: "🍗" },
     apple:   { file: "Apple_in_lightbox.jpg",                 emoji: "🍎" },
     greens:  { file: "Broccoli_and_cross_section_edit.jpg",   emoji: "🥦" },
-    meal:    { file: "Oyakodon_003.jpg",                      emoji: "🍱" }
+    meal:    { file: "Oyakodon_003.jpg",                      emoji: "🍱" },
+
+    // Lifestyle photos from Pexels (free to use)
+    pxNoodles:  { url: "https://images.pexels.com/photos/12737797/pexels-photo-12737797.jpeg", emoji: "🍜" },
+    pxTomatoes: { url: "https://images.pexels.com/photos/9816726/pexels-photo-9816726.jpeg",  emoji: "🍅" },
+    pxSandwich: { url: "https://images.pexels.com/photos/31970812/pexels-photo-31970812.jpeg", emoji: "🥪" },
+    pxTofu:     { url: "https://images.pexels.com/photos/7160695/pexels-photo-7160695.jpeg",  emoji: "🥗" },
+    pxBanana:   { url: "https://images.pexels.com/photos/1166648/pexels-photo-1166648.jpeg",  emoji: "🍌" }
 };
 
 // Web address of a photo, in a small size so the page loads fast
 function photoUrl(key, width) {
+    if (PHOTOS[key].url) return PHOTOS[key].url + "?auto=compress&cs=tinysrgb&w=" + Math.round((width || 400) * 1.5);
     return PHOTO_BASE + encodeURIComponent(PHOTOS[key].file) + "?width=" + (width || 400);
 }
 
