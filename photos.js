@@ -5,7 +5,7 @@ const PHOTO_BASE = "https://commons.wikimedia.org/wiki/Special:FilePath/";
 const PHOTOS = {
     tomato:  { file: "Tomato_je.jpg",                         emoji: "🍅" },
     rice:    { file: "Meshi_001.jpg",                         emoji: "🍚" },
-    egg:     { file: "6-Pack-Chicken-Eggs.jpg",               emoji: "🥚" },
+    egg:     { url: "https://images.pexels.com/photos/19891628/pexels-photo-19891628.jpeg", emoji: "🥚" },
     bread:   { file: "Soda_bread.jpg",                        emoji: "🍞" },
     potato:  { file: "Patates.jpg",                           emoji: "🥔" },
     onion:   { file: "Onion_on_White.JPG",                    emoji: "🧅" },
