@@ -11,7 +11,7 @@ const PHOTOS = {
     onion:   { file: "Onion_on_White.JPG",                    emoji: "🧅" },
     noodles: { file: "Ramen_20121203.jpg",                    emoji: "🍜" },
     milk   : { url: "https://images.pexels.com/photos/12984540/pexels-photo-12984540.jpeg", emoji: "🥛" },
-    banana : { url: "https://images.pexels.com/photos/1166648/pexels-photo-1166648.jpeg", emoji: "🍌" },
+    banana:  { file: "Banana-Single.jpg", emoji: "🍌" },
     cheese:  { file: "Emmentaler.jpg",                        emoji: "🧀" },
     cabbage: { url: "https://images.pexels.com/photos/40581879/pexels-photo-40581879.jpeg", emoji: "🥬" },
     chicken: { url: "https://images.pexels.com/photos/5769384/pexels-photo-5769384.jpeg", emoji: "🍗" },
@@ -24,7 +24,7 @@ const PHOTOS = {
     pxTomatoes: { url: "https://images.pexels.com/photos/9816726/pexels-photo-9816726.jpeg",  emoji: "🍅" },
     pxSandwich: { url: "https://images.pexels.com/photos/31970812/pexels-photo-31970812.jpeg", emoji: "🥪" },
     pxTofu:     { url: "https://images.pexels.com/photos/7160695/pexels-photo-7160695.jpeg",  emoji: "🥗" },
-    pxBanana:   { url: "https://images.pexels.com/photos/1166648/pexels-photo-1166648.jpeg",  emoji: "🍌" }
+    pxBanana:   { file: "Banana-Single.jpg", emoji: "🍌" }
 };
 
 // Web address of a photo, in a small size so the page loads fast
