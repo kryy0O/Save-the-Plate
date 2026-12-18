@@ -6,16 +6,16 @@
 @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap');
 
 :root {
-    --leaf: #1F5135;        /* primary green */
-    --leaf-2: #2E7D4F;      /* lighter green */
-    --tomato: #E8452C;      /* action color */
-    --tomato-dark: #C7351E;
+    --leaf: #5A3720;        /* espresso brown */
+    --leaf-2: #B0702F;      /* caramel */
+    --tomato: #E2662A;      /* action color */
+    --tomato-dark: #C2531C;
     --butter: #F6D66B;      /* highlight */
-    --paper: #F7F8F3;       /* page background */
-    --mint: #EEF4EA;        /* soft surface */
-    --line: #DCE5D7;        /* borders */
-    --ink: #17201A;         /* text */
-    --muted: #5B6B60;       /* secondary text */
+    --paper: #FBF6EE;       /* page background */
+    --mint: #F5EADB;        /* soft surface */
+    --line: #EADBC7;        /* borders */
+    --ink: #24180F;         /* text */
+    --muted: #75604E;       /* secondary text */
     --radius: 18px;
     --display: 'Bricolage Grotesque', 'Figtree', sans-serif;
     --body: 'Figtree', system-ui, sans-serif;
@@ -76,7 +76,7 @@ section {
     justify-content: space-between;
     gap: 20px;
     padding: 16px 7%;
-    background: rgba(247, 248, 243, 0.92);
+    background: rgba(251, 246, 238, 0.92);
     backdrop-filter: blur(10px);
     border-bottom: 1px solid transparent;
     transition: border-color 0.3s;
@@ -264,7 +264,7 @@ section {
 /* ---------------- Home: numbers band ---------------- */
 .band {
     background: var(--leaf);
-    color: #E7F0E3;
+    color: #F3E6D4;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 40px;
@@ -286,7 +286,7 @@ section {
 .band small {
     display: block;
     margin-top: 6px;
-    color: #A9C2AE;
+    color: #D2B593;
     font-size: 13px;
 }
 
@@ -359,7 +359,7 @@ section {
     font-size: 34px;
 }
 .tile.big p {
-    color: #CFE0CC;
+    color: #E6D2B8;
 }
 .tile.big i {
     color: var(--butter);
@@ -694,7 +694,7 @@ select:focus {
 /* ---------------- Footer ---------------- */
 .footer {
     background: var(--ink);
-    color: #AEBBB1;
+    color: #C2AF9C;
     padding: 64px 7% 24px;
     margin-top: 40px;
 }
@@ -710,7 +710,7 @@ select:focus {
 }
 .footer a {
     display: block;
-    color: #AEBBB1;
+    color: #C2AF9C;
     text-decoration: none;
     margin-bottom: 8px;
     font-size: 15px;
@@ -741,7 +741,7 @@ select:focus {
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    background: #2A352D;
+    background: #3A2A1E;
     font-size: 20px;
     color: #fff;
     margin: 0;
@@ -751,7 +751,7 @@ select:focus {
     color: #fff;
 }
 .copyright {
-    border-top: 1px solid #2A352D;
+    border-top: 1px solid #3A2A1E;
     margin-top: 40px;
     padding-top: 20px;
     font-size: 13px;
@@ -982,7 +982,7 @@ select:focus {
     margin-bottom: 18px;
 }
 .step p {
-    color: #CFE0CC;
+    color: #E6D2B8;
     font-size: 20px;
     max-width: 30ch;
     margin-bottom: 24px;
@@ -1024,7 +1024,7 @@ select:focus {
     height: 100%;
     object-fit: cover;
     border-radius: 32px;
-    background: #2C6545;
+    background: #6E4527;
 }
 .story-photo .sp-small,
 .story-photo > .emoji:last-child {
@@ -1037,7 +1037,7 @@ select:focus {
     object-fit: cover;
     border-radius: 50%;
     border: 8px solid var(--leaf);
-    background: #2C6545;
+    background: #6E4527;
 }
 
 /* ---- General reveal ---- */
@@ -1097,7 +1097,7 @@ select:focus {
     opacity: 0.75;
     animation: drift 14s ease-in-out infinite alternate;
 }
-.blob.b1 { width: 340px; height: 340px; background: #9CCB8E; top: 8%; left: 18%; }
+.blob.b1 { width: 340px; height: 340px; background: #E8B27A; top: 8%; left: 18%; }
 .blob.b2 { width: 260px; height: 260px; background: var(--butter); bottom: 6%; right: 4%; animation-delay: -5s; }
 .blob.b3 { width: 220px; height: 220px; background: #F59A83; top: 2%; right: 10%; animation-delay: -9s; opacity: 0.6; }
 @keyframes drift {
@@ -1110,7 +1110,7 @@ select:focus {
     -webkit-backdrop-filter: blur(18px) saturate(160%);
     backdrop-filter: blur(18px) saturate(160%);
     border: 1px solid rgba(255, 255, 255, 0.75);
-    box-shadow: 0 20px 50px rgba(31, 81, 53, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    box-shadow: 0 20px 50px rgba(90, 55, 32, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.8);
     border-radius: 26px;
 }
 
@@ -1179,11 +1179,11 @@ select:focus {
 .found { display: flex; align-items: center; gap: 8px; font-weight: 700; color: var(--ink); font-size: 15px; }
 .pulse {
     width: 10px; height: 10px; border-radius: 50%; background: var(--leaf-2);
-    box-shadow: 0 0 0 0 rgba(46, 125, 79, 0.5);
+    box-shadow: 0 0 0 0 rgba(176, 112, 47, 0.5);
     animation: pulse 1.8s infinite;
 }
 @keyframes pulse {
-    to { box-shadow: 0 0 0 12px rgba(46, 125, 79, 0); }
+    to { box-shadow: 0 0 0 12px rgba(176, 112, 47, 0); }
 }
 
 /* gentle floating */
@@ -1200,15 +1200,15 @@ select:focus {
 
 /* glass on the header and chat button */
 .header {
-    background: rgba(247, 248, 243, 0.6);
+    background: rgba(251, 246, 238, 0.6);
     -webkit-backdrop-filter: blur(18px) saturate(170%);
     backdrop-filter: blur(18px) saturate(170%);
 }
 .header.sticky {
-    box-shadow: 0 8px 30px rgba(23, 32, 26, 0.06);
+    box-shadow: 0 8px 30px rgba(36, 24, 15, 0.06);
 }
 .pp-launch {
-    background: rgba(232, 69, 44, 0.85) !important;
+    background: rgba(226, 102, 42, 0.85) !important;
     -webkit-backdrop-filter: blur(12px);
     backdrop-filter: blur(12px);
     border: 1px solid rgba(255, 255, 255, 0.5) !important;

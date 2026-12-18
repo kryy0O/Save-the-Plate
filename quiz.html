@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Save the Plate - Food Waste Quiz</title>
     <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
-    <link rel="stylesheet" href="style.css?v=13">
+    <link rel="stylesheet" href="style.css?v=14">
 </head>
 <body>
 
@@ -34,7 +34,7 @@
 
 <section>
     <div class="card" id="quiz" style="max-width:700px;margin:auto">
-        <p id="progress" style="color:#E8452C;font-weight:600"></p>
+        <p id="progress" style="color:#E2662A;font-weight:600"></p>
         <h3 id="question"></h3>
         <div id="options" style="margin:16px 0"></div>
         <p id="feedback"></p>
@@ -88,9 +88,9 @@
         const buttons = document.querySelectorAll("#options button");
         buttons.forEach(function (b) { b.disabled = true; });
 
-        buttons[item.answer].style.background = "#2E7D4F";
+        buttons[item.answer].style.background = "#B0702F";
         buttons[item.answer].style.color = "#fff";
-        buttons[item.answer].style.borderColor = "#2E7D4F";
+        buttons[item.answer].style.borderColor = "#B0702F";
 
         const feedback = document.getElementById("feedback");
         if (i === item.answer) {
@@ -159,7 +159,7 @@
     <p class="copyright">© 2026 Save the Plate. All rights reserved.</p>
 </footer>
 
-<script src="script.js?v=13"></script>
-<script src="chatbot.js?v=13"></script>
+<script src="script.js?v=14"></script>
+<script src="chatbot.js?v=14"></script>
 </body>
 </html>

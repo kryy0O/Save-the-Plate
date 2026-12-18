@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Save the Plate - Nutrition Diary</title>
     <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
-    <link rel="stylesheet" href="style.css?v=13">
-    <script src="photos.js?v=13"></script>
-    <script src="foods.js?v=13"></script>
+    <link rel="stylesheet" href="style.css?v=14">
+    <script src="photos.js?v=14"></script>
+    <script src="foods.js?v=14"></script>
 </head>
 <body>
 
@@ -54,7 +54,7 @@
                 </div>
             </div>
             <div class="legend">
-                <span><i class="dot" style="background:#2E7D4F"></i>Protein <b id="pctP">0%</b></span>
+                <span><i class="dot" style="background:#B0702F"></i>Protein <b id="pctP">0%</b></span>
                 <span><i class="dot" style="background:#E9B730"></i>Carbs <b id="pctC">0%</b></span>
                 <span><i class="dot" style="background:#8e6cc9"></i>Fat <b id="pctF">0%</b></span>
             </div>
@@ -130,11 +130,11 @@
     .ring {
         width: 130px; height: 130px; border-radius: 50%;
         display: flex; align-items: center; justify-content: center;
-        background: conic-gradient(#E8452C 0deg, #eee 0deg);
+        background: conic-gradient(#E2662A 0deg, #eee 0deg);
         position: relative; transition: background 0.5s;
     }
     .ring::before { content: ""; position: absolute; inset: 14px; background: #fff; border-radius: 50%; }
-    .ring span { position: relative; font-size: 24px; font-weight: 700; color: #17201A; }
+    .ring span { position: relative; font-size: 24px; font-weight: 700; color: #24180F; }
     .ring-box p { margin-top: 8px; font-weight: 600; }
     .legend { display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; font-size: 15px; }
     .dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
@@ -143,23 +143,23 @@
     .bar { height: 12px; background: #f1f1f1; border-radius: 10px; overflow: hidden; margin-top: 4px; }
     .bar div { height: 100%; border-radius: 10px; transition: width 0.6s; }
     .target-edit { margin-top: 10px; font-weight: 500; }
-    .target-edit input { width: 120px; padding: 8px 14px; font-size: 15px; border: 2px solid #DCE5D7; border-radius: 30px; margin-left: 8px; outline: none; }
-    .target-edit input:focus { border-color: #E8452C; }
+    .target-edit input { width: 120px; padding: 8px 14px; font-size: 15px; border: 2px solid #EADBC7; border-radius: 30px; margin-left: 8px; outline: none; }
+    .target-edit input:focus { border-color: #E2662A; }
     .macro-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 20px; }
-    .macro-tiles div { background: #EEF4EA; border-radius: 14px; padding: 12px; text-align: center; }
-    .macro-tiles b { display: block; font-size: 20px; color: #17201A; }
+    .macro-tiles div { background: #F5EADB; border-radius: 14px; padding: 12px; text-align: center; }
+    .macro-tiles b { display: block; font-size: 20px; color: #24180F; }
     .macro-tiles span { font-size: 13px; color: #888; }
     .target-edit small { display: block; color: #888; }
-    .form-box input[type="number"] { padding: 12px 14px; font-size: 15px; border: 2px solid #DCE5D7; border-radius: 30px; width: 100px; margin: 6px; outline: none; }
-    .preview { font-weight: 500; color: #2E7D4F; margin-top: 8px; }
+    .form-box input[type="number"] { padding: 12px 14px; font-size: 15px; border: 2px solid #EADBC7; border-radius: 30px; width: 100px; margin: 6px; outline: none; }
+    .preview { font-weight: 500; color: #B0702F; margin-top: 8px; }
     .diary-head { display: flex; justify-content: space-between; align-items: center; }
     .diary { width: 100%; border-collapse: collapse; margin-top: 12px; }
     .diary th { text-align: left; font-size: 14px; color: #888; padding: 8px; border-bottom: 2px solid #f1f1f1; }
     .diary td { padding: 8px; border-bottom: 1px solid #f5f5f5; }
-    .diary .meal-row td { background: #EEF4EA; font-weight: 600; color: #1F5135; }
+    .diary .meal-row td { background: #F5EADB; font-weight: 600; color: #5A3720; }
     .diary-photo { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; display: block; }
     .diary .emoji { width: 44px; height: 44px; font-size: 24px; margin: 0; }
-    .diary tfoot td, .total-row td { font-weight: 700; color: #17201A; border-top: 2px solid #f1f1f1; }
+    .diary tfoot td, .total-row td { font-weight: 700; color: #24180F; border-top: 2px solid #f1f1f1; }
     @media (max-width: 840px) {
         .nut-top { grid-template-columns: 1fr; }
         .rings { flex-wrap: nowrap; gap: 6px; }
@@ -182,7 +182,7 @@
     .search-wrap > i { position: absolute; left: 16px; top: 50%; transform: translateY(-50%); font-size: 20px; color: var(--muted); pointer-events: none; }
     .search-wrap input { width: 100%; padding-left: 44px; }
     .results { position: absolute; z-index: 50; left: 0; right: 0; top: calc(100% + 6px); list-style: none; background: #fff;
-        border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 16px 40px rgba(23,32,26,.14); padding: 6px; max-height: 360px; overflow-y: auto; display: none; }
+        border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 16px 40px rgba(36, 24, 15,.14); padding: 6px; max-height: 360px; overflow-y: auto; display: none; }
     .results.show { display: block; }
     .results li { display: flex; align-items: center; gap: 12px; padding: 8px 10px; border-radius: 12px; cursor: pointer; }
     .results li.active, .results li:hover { background: var(--mint); }
@@ -386,16 +386,16 @@
         const used = Math.min(t.kcal / goal, 1);
         const over = t.kcal > goal;
         document.getElementById("kcalConsumed").textContent = r0(t.kcal);
-        ring("ringConsumed", [[over ? "#e53935" : "#E8452C", used * 360]]);
+        ring("ringConsumed", [[over ? "#e53935" : "#E2662A", used * 360]]);
 
         const left = goal - t.kcal;
         document.getElementById("kcalLeft").textContent = r0(Math.abs(left));
-        document.getElementById("kcalLeft").style.color = left < 0 ? "#e53935" : "#17201A";
-        ring("ringLeft", [["#2E7D4F", Math.max(left, 0) / goal * 360]]);
+        document.getElementById("kcalLeft").style.color = left < 0 ? "#e53935" : "#24180F";
+        ring("ringLeft", [["#B0702F", Math.max(left, 0) / goal * 360]]);
 
         const pK = t.p * 4, cK = t.c * 4, fK = t.f * 9, sum = pK + cK + fK;
         if (sum > 0) {
-            ring("ringMacro", [["#2E7D4F", pK / sum * 360], ["#E9B730", cK / sum * 360], ["#8e6cc9", fK / sum * 360]]);
+            ring("ringMacro", [["#B0702F", pK / sum * 360], ["#E9B730", cK / sum * 360], ["#8e6cc9", fK / sum * 360]]);
             document.getElementById("pctP").textContent = r0(pK / sum * 100) + "%";
             document.getElementById("pctC").textContent = r0(cK / sum * 100) + "%";
             document.getElementById("pctF").textContent = r0(fK / sum * 100) + "%";
@@ -406,8 +406,8 @@
 
         // ----- target bars (25% protein, 50% carbs, 25% fat) -----
         const targets = [
-            { name: "Energy",  val: t.kcal, max: goal,              unit: "kcal", color: "#1F5135" },
-            { name: "Protein", val: t.p,    max: goal * 0.25 / 4,   unit: "g",    color: "#2E7D4F" },
+            { name: "Energy",  val: t.kcal, max: goal,              unit: "kcal", color: "#5A3720" },
+            { name: "Protein", val: t.p,    max: goal * 0.25 / 4,   unit: "g",    color: "#B0702F" },
             { name: "Carbs",   val: t.c,    max: goal * 0.50 / 4,   unit: "g",    color: "#E9B730" },
             { name: "Fat",     val: t.f,    max: goal * 0.25 / 9,   unit: "g",    color: "#8e6cc9" },
             { name: "Fiber",   val: t.fib,  max: 28,                unit: "g",    color: "#66bb6a" }
@@ -484,7 +484,7 @@
     <p class="copyright">© 2026 Save the Plate. All rights reserved.</p>
 </footer>
 
-<script src="script.js?v=13"></script>
-<script src="chatbot.js?v=13"></script>
+<script src="script.js?v=14"></script>
+<script src="chatbot.js?v=14"></script>
 </body>
 </html>
