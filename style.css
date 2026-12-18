@@ -759,14 +759,7 @@ select:focus {
 }
 
 /* ---------------- Motion ---------------- */
-@media (prefers-reduced-motion: reduce) {
-    *,
-    *::before,
-    *::after {
-        animation: none !important;
-        transition: none !important;
-    }
-}
+
 
 /* ---------------- Responsive ---------------- */
 @media (max-width: 1100px) {
@@ -1088,13 +1081,6 @@ select:focus {
     .statement { min-height: 70vh; }
 }
 
-/* ---- Respect "reduce motion" ---- */
-@media (prefers-reduced-motion: reduce) {
-    .hero-pin { height: auto; }
-    .hero-pin .hero { position: static; }
-    .reveal, .stagger > *, .split .w > span { opacity: 1 !important; transform: none !important; }
-    .statement .words span { opacity: 1; }
-}
 
 /* =========================================================
    Floating glass cards (hero)
@@ -1241,9 +1227,7 @@ select:focus {
     .fl .glass { padding: 10px 14px 10px 10px; gap: 10px; }
     .fl p b { font-size: 15px; }
 }
-@media (prefers-reduced-motion: reduce) {
-    .bob, .blob, .pulse { animation: none !important; }
-}
+
 .fl-5 { top: 60%; right: -4%; z-index: 3; }
 .fl-4 { top: 82%; right: 14%; }
 .fl-main { top: 28%; left: 10%; width: 60%; }
@@ -1252,3 +1236,17 @@ select:focus {
     .fl-main { top: 31%; left: 6%; width: 88%; }
     .fl-4 { top: 84%; right: 0; }
 }
+
+/* keep cards fully on screen, floating free of the edges */
+@media (min-width: 961px) {
+    .fl-1 { top: 3%;  left: 3%; }
+    .fl-2 { top: 8%;  right: 3%; }
+    .fl-3 { top: 66%; left: 3%; }
+    .fl-5 { top: 50%; right: 2%; }
+    .fl-4 { top: 82%; right: 18%; }
+}
+@keyframes bob {
+    0%, 100% { transform: translateY(0) rotate(-0.8deg); }
+    50% { transform: translateY(-22px) rotate(0.8deg); }
+}
+.fl-3 .ph img { object-fit: contain !important; background: #fff; padding: 6px; }

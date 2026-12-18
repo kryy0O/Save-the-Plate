@@ -1,6 +1,6 @@
 // ===== Shared script for all pages =====
 (function () {
-    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const reduce = false; // effects always on (school PCs often turn animations off)
     const small = () => window.innerWidth <= 960;
 
     // ---------- Hamburger menu (mobile) ----------
