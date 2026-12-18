@@ -7,7 +7,7 @@ const PHOTOS = {
     rice   : { url: "https://images.pexels.com/photos/13796760/pexels-photo-13796760.jpeg", emoji: "🍚" },
     egg:     { url: "https://images.pexels.com/photos/19891628/pexels-photo-19891628.jpeg", emoji: "🥚" },
     bread  : { url: "https://images.pexels.com/photos/8599720/pexels-photo-8599720.jpeg", emoji: "🍞" },
-    potato : { url: "https://images.pexels.com/photos/4110456/pexels-photo-4110456.jpeg", emoji: "🥔" },
+    potato:  { file: "Patates.jpg", emoji: "🥔" },
     onion:   { file: "Onion_on_White.JPG",                    emoji: "🧅" },
     noodles: { file: "Ramen_20121203.jpg",                    emoji: "🍜" },
     milk   : { url: "https://images.pexels.com/photos/12984540/pexels-photo-12984540.jpeg", emoji: "🥛" },
